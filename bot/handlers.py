@@ -49,9 +49,9 @@ HELP_TEXT = (
     "Новый таймер заменяет предыдущий в этом чате."
 )
 
-EXPIRED_TEXT = "Время вышло!"
-CANCELLED_TEXT = "Таймер отменён"
-NO_TIMER_TEXT = "У вас нет активного таймера."
+EXPIRED_TEXT = "🎉 Время вышло!"
+CANCELLED_TEXT = "❌ Таймер отменён"
+NO_TIMER_TEXT = "ℹ️ У вас нет активного таймера."
 
 Command = tuple[str, str]
 
